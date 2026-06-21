@@ -1,0 +1,55 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f8fafc;
+  font-family: Arial, sans-serif;
+}
+
+.snapshot-container {
+  width: 520px;
+  padding: 32px;
+  text-align: center;
+  background-color: white;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+.snapshot-container h1 {
+  margin-bottom: 20px;
+  color: #1f2937;
+}
+
+.count-text {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+.snapshot-text {
+  font-size: 18px;
+  margin-bottom: 24px;
+  color: #4b5563;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.button-group button {
+  padding: 12px 18px;
+  font-size: 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+.button-group button:hover {
+  background-color: #1d4ed8;
+}
